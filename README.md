@@ -184,6 +184,7 @@ C++ DSA practice and LeetCode solutions.
 | [0112-path-sum](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0226-invert-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -214,6 +215,7 @@ C++ DSA practice and LeetCode solutions.
 | [0199-binary-tree-right-side-view](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0543-diameter-of-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/1971-find-if-path-exists-in-graph) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -243,4 +245,12 @@ C++ DSA practice and LeetCode solutions.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0020-valid-parentheses) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/1971-find-if-path-exists-in-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
