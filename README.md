@@ -184,6 +184,7 @@ C++ DSA practice and LeetCode solutions.
 | [0112-path-sum](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0226-invert-binary-tree) |
+| [0547-number-of-provinces](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
@@ -216,6 +217,7 @@ C++ DSA practice and LeetCode solutions.
 | [0199-binary-tree-right-side-view](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/1971-find-if-path-exists-in-graph) |
 ## Prefix Sum
@@ -250,10 +252,12 @@ C++ DSA practice and LeetCode solutions.
 ## Union-Find
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
