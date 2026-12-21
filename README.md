@@ -73,6 +73,7 @@ C++ DSA practice and LeetCode solutions.
 | [0704-binary-search](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0875-koko-eating-bananas) |
+| [0994-rotting-oranges](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0994-rotting-oranges) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -188,6 +189,7 @@ C++ DSA practice and LeetCode solutions.
 | [0226-invert-binary-tree](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0841-keys-and-rooms) |
+| [0994-rotting-oranges](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
@@ -268,4 +270,5 @@ C++ DSA practice and LeetCode solutions.
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
