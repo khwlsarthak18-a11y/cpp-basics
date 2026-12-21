@@ -61,6 +61,7 @@ C++ DSA practice and LeetCode solutions.
 | [0150-evaluate-reverse-polish-notation](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0200-number-of-islands](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0238-product-of-array-except-self) |
 | [0349-intersection-of-two-arrays](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0349-intersection-of-two-arrays) |
@@ -183,6 +184,7 @@ C++ DSA practice and LeetCode solutions.
 | [0111-minimum-depth-of-binary-tree](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0841-keys-and-rooms) |
@@ -215,6 +217,7 @@ C++ DSA practice and LeetCode solutions.
 | [0144-binary-tree-preorder-traversal](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0547-number-of-provinces) |
@@ -252,6 +255,7 @@ C++ DSA practice and LeetCode solutions.
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
@@ -260,4 +264,8 @@ C++ DSA practice and LeetCode solutions.
 | [0547-number-of-provinces](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/1971-find-if-path-exists-in-graph) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
