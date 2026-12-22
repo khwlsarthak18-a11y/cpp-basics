@@ -69,6 +69,7 @@ C++ DSA practice and LeetCode solutions.
 | [0414-third-maximum-number](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0414-third-maximum-number) |
 | [0496-next-greater-element-i](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0503-next-greater-element-ii) |
+| [0542-01-matrix](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0542-01-matrix) |
 | [0628-maximum-product-of-three-numbers](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0739-daily-temperatures) |
@@ -144,6 +145,7 @@ C++ DSA practice and LeetCode solutions.
 | [0053-maximum-subarray](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0542-01-matrix) |
 ## Memoization
 |  |
 | ------- |
@@ -187,6 +189,7 @@ C++ DSA practice and LeetCode solutions.
 | [0199-binary-tree-right-side-view](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0226-invert-binary-tree) |
+| [0542-01-matrix](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0994-rotting-oranges) |
@@ -270,5 +273,6 @@ C++ DSA practice and LeetCode solutions.
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/khwlsarthak18-a11y/cpp-basics/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
